@@ -1,0 +1,10 @@
+.login-button {
+  background-color: #f8fafc;
+  color: #303150;
+  border-radius: 8px;
+  height: 40px;
+  width: 110px;
+  cursor: pointer;
+  outline: none;
+  border: none;
+}
